@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dr. Himanshu Katiyar | Biography</title>
+
+<meta name="description"
+content="Academic journey, research, teaching, and professional profile of Dr. Himanshu Katiyar, Associate Professor of Electronics Engineering.">
+
+<style>
+:root {
+    --primary: #12345a;
+    --secondary: #176b87;
+    --accent: #e6a23c;
+    --light: #f3f7fb;
+    --dark: #263445;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.8;
+    color: var(--dark);
+    background: var(--light);
+}
+
+/* Navigation */
+nav {
+    background: var(--primary);
+    color: white;
+    padding: 14px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* Hero section */
+.hero {
+    min-height: 470px;
+    background:
+        linear-gradient(rgba(10,35,65,.88), rgba(10,35,65,.88)),
+        url("https://images.unsplash.com/photo-1497366754035-f200968a6e72")
+        center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    color: #f5c46b;
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 17px;
+}
+
+/* Main content */
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    padding: 65px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    color: var(--primary);
+    font-size: 30px;
+}
+
+.section-title span {
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--accent);
+    margin: 12px auto;
+}
+
+.content-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 22px rgba(0,0,0,.06);
+    margin-bottom: 22px;
+}
+
+.content-box h3 {
+    color: var(--secondary);
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.content-box p {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+/* Highlight cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.card h3 {
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+/* Timeline */
+.timeline {
+    border-left: 3px solid var(--secondary);
+    padding-left: 25px;
+    margin-left: 15px;
+}
+
+.timeline-item {
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: "";
+    width: 13px;
+    height: 13px;
+    background: var(--accent);
+    border-radius: 50%;
+    position: absolute;
+    left: -33px;
+    top: 9px;
+}
+
+.timeline-item h3 {
+    color: var(--primary);
+}
+
+/* Quote */
+.quote {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 55px 25px;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.quote strong {
+    display: block;
+    color: #f5c46b;
+    margin-top: 15px;
+    font-size: 15px;
+    font-style: normal;
+}
+
+/* Footer */
+footer {
+    background: #0b223c;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer a {
+    color: #f5c46b;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media(max-width: 800px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    section {
+        padding: 45px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">Dr. Himanshu Katiyar</div>
+    <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#mentorship">Mentorship</a></li>
+        <li><a href="#vision">Vision</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="top">
+    <div class="hero-content">
+        <h1>Dr. Himanshu Katiyar</h1>
+        <h2>Academic | Researcher | Educator | Innovator</h2>
+        <p>
+            A journey of knowledge, research, innovation and
+            contribution to engineering education.
+        </p>
+    </div>
+</header>
+
+<!-- Introduction -->
+<section id="journey">
+<div class="container">
+
+    <div class="section-title">
+        <h2>My Journey</h2>
+        <span></span>
+    </div>
+
+    <div class="content-box">
+        <h3>From Curiosity to Contribution</h3>
+
+        <p>
+        Every journey begins with a dream. Some dreams are born
+        from curiosity, while others grow through determination,
+        hard work and a desire to make a meaningful contribution
+        to society.
+        </p>
+
+        <p>
+        My professional journey has been shaped by academic
+        dedication, research excellence, teaching and a lifelong
+        passion for learning. From my early education in
+        Electronics and Communication Engineering to doctoral
+        research in wireless communication, each stage has
+        strengthened my commitment to knowledge and innovation.
+        </p>
+
+        <p>
+        I believe that education is not merely the transfer of
+        information. It is the process of inspiring young minds,
+        encouraging independent thinking and helping students
+        discover their potential.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- Education -->
+<section id="education">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Academic Background</h2>
+        <span></span>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Ph.D. in Wireless Communication</h3>
+            <p>Indian Institute of Technology Guwahati | 2011</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>M.Tech in Electronics and Communication</h3>
+            <p>
+            Madan Mohan Malaviya Engineering College,
+            Gorakhpur | 2004
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>B.E. in Electronics and Communication Engineering</h3>
+            <p>M.I.T. Moradabad | 2001</p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- Teaching -->
+<section id="teaching">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Teaching and Professional Career</h2>
+        <span></span>
+    </div>
+
+    <div class="content-box">
+        <h3>A Passion for Teaching</h3>
+
+        <p>
+        My teaching career began in 2004 at SRMSCET, Bareilly.
+        I subsequently served at NIEC, Lucknow, and BBD Group,
+        Lucknow, where I also undertook departmental leadership
+        responsibilities.
+        </p>
+
+        <p>
+        In December 2017, I joined Rajkiya Engineering College,
+        Sonbhadra, where I have contributed to teaching,
+        academic administration and institutional development.
+        </p>
+
+        <p>
+        My institutional responsibilities have included
+        Head of Department, Controller of Examination and
+        Dean Academics.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- Research -->
+<section id="research">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Research and Innovation</h2>
+        <span></span>
+    </div>
+
+    <div class="content-box">
+        <h3>Exploring the World of Wireless Communication</h3>
+
+        <p>
+        Wireless communication has remained at the centre of
+        my research interests. My research areas include
+        cooperative communication, relay networks, MIMO,
+        MIMO-OFDM, cognitive radio, channel modelling and
+        Intelligent Reflecting Surface (IRS)-assisted
+        communication.
+        </p>
+
+        <p>
+        My research focuses on challenges such as multipath
+        fading, signal reliability, outage probability,
+        bit error rate, diversity combining and efficient
+        utilization of communication resources.
+        </p>
+
+        <h3>Emerging Technologies</h3>
+
+        <p>
+        My technical interests include Software Defined Radio
+        (SDR), USRP, GNU Radio, LabVIEW, embedded systems,
+        5G and beyond communication, and emerging 6G technologies.
+        </p>
+
+        <h3>Research for Real-World Applications</h3>
+
+        <p>
+        An important research direction is IRS-assisted
+        communication for the Internet of Things in underground
+        mines. This work explores reliable wireless connectivity
+        for monitoring, safety and intelligent mining operations.
+        </p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Wireless Communication</h3>
+            <p>MIMO, OFDM, cooperative and relay communication.</p>
+        </div>
+
+        <div class="card">
+            <h3>5G and 6G</h3>
+            <p>Intelligent Reflecting Surfaces and next-generation networks.</p>
+        </div>
+
+        <div class="card">
+            <h3>SDR and IoT</h3>
+            <p>USRP, GNU Radio, LabVIEW and embedded systems.</p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- Mentorship -->
+<section id="mentorship">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Mentorship and Academic Leadership</h2>
+        <span></span>
+    </div>
+
+    <div class="content-box">
+        <h3>Building the Next Generation of Researchers</h3>
+
+        <p>
+        One of the most rewarding aspects of an academic career
+        is the opportunity to guide students and young researchers.
+        I consider research supervision a collaborative journey
+        in which students are encouraged to ask meaningful
+        questions, explore new ideas and develop confidence.
+        </p>
+
+        <p>
+        Through academic administration, research projects,
+        workshops, conferences and faculty development
+        programmes, I have also sought to contribute to
+        institutional growth and the wider academic community.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- Vision -->
+<section id="vision">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Looking Towards the Future</h2>
+        <span></span>
+    </div>
+
+    <div class="content-box">
+        <h3>A Continuous Journey of Learning</h3>
+
+        <p>
+        Technology never stands still. From traditional wireless
+        networks to 4G, 5G and emerging 6G systems, communication
+        engineering continues to create new possibilities.
+        </p>
+
+        <p>
+        I remain committed to exploring these possibilities
+        through research, teaching, experimentation and
+        collaboration. My future-oriented interests include
+        intelligent reflecting surfaces, advanced wireless
+        networks, software-defined radio and smart communication
+        systems.
+        </p>
+
+        <p>
+        I believe that curiosity is one of the most valuable
+        qualities a person can possess. Every unanswered question
+        offers an opportunity to learn, and every challenge can
+        become the starting point of a new idea.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- Quote -->
+<div class="quote">
+    "Learning never ends, research never stops, and the true
+    achievement of an educator lies in inspiring others to
+    discover what they are capable of becoming."
+
+    <strong>— Dr. Himanshu Katiyar</strong>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>
+        © <span id="year"></span> Dr. Himanshu Katiyar.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Department of Electronics Engineering |
+        Rajkiya Engineering College, Sonbhadra
+    </p>
+
+    <p>
+        <a href="#top">Back to Top ↑</a>
+    </p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
